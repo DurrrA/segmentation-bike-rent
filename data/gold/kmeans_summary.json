@@ -1,0 +1,35 @@
+{
+  "engine": "pyspark",
+  "best_k": 2,
+  "best_silhouette": 0.7199967554151817,
+  "scores": {
+    "2": 0.7199967554151817,
+    "3": 0.3349417312598773,
+    "4": 0.4317461920587388,
+    "5": 0.4042142902269378,
+    "6": 0.4289756441428411,
+    "7": 0.38727743721059016,
+    "8": 0.4178364551351093
+  },
+  "rows_clustered": 776531,
+  "numeric_features": [
+    "trip_duration_min",
+    "start_hour",
+    "day_of_week",
+    "is_weekend",
+    "start_station_number",
+    "end_station_number"
+  ],
+  "categorical_features": [
+    "bike_model"
+  ],
+  "feature_reasons": {
+    "trip_duration_min": "Membedakan perjalanan singkat, normal, dan panjang.",
+    "start_hour": "Menangkap pola jam sibuk pagi, siang, sore, dan malam.",
+    "day_of_week": "Membedakan pola hari kerja dan akhir pekan.",
+    "is_weekend": "Memperjelas perilaku commuting dibanding perjalanan santai.",
+    "start_station_number": "Menangkap titik awal perjalanan yang sering dipakai.",
+    "end_station_number": "Menangkap titik akhir perjalanan yang sering dipakai.",
+    "bike_model": "Membedakan pola penggunaan berdasarkan tipe sepeda jika tersedia."
+  }
+}

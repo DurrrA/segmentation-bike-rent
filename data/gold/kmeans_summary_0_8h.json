@@ -1,0 +1,37 @@
+{
+  "objective": "K-Means segmentation with duration filter 0-8 hours",
+  "duration_filter_minutes": {
+    "min_exclusive": 0,
+    "max_inclusive": 60
+  },
+  "best_k": 2,
+  "best_silhouette": 0.2656792425532345,
+  "scores": {
+    "2": 0.2656792425532345,
+    "3": 0.17068238805217598,
+    "4": 0.1424561938897436,
+    "5": 0.13953280005602758,
+    "6": 0.13403437187579756,
+    "7": 0.14182375393849653,
+    "8": 0.13976468299893605
+  },
+  "rows_clustered": 749656,
+  "numeric_features": [
+    "trip_duration_min",
+    "start_hour",
+    "day_of_week",
+    "is_weekend",
+    "start_station_number",
+    "end_station_number"
+  ],
+  "categorical_features": [
+    "bike_model",
+    "start_station",
+    "end_station"
+  ],
+  "outputs": {
+    "clustered": "/mnt/c/Users/varaz/Documents/project/bigdata/data/gold/trips_clustered_0_8h.parquet",
+    "profiles": "/mnt/c/Users/varaz/Documents/project/bigdata/data/gold/cluster_profiles_0_8h.parquet",
+    "summary": "/mnt/c/Users/varaz/Documents/project/bigdata/data/gold/kmeans_summary_0_8h.json"
+  }
+}

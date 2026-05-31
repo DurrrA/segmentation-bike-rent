@@ -1,0 +1,5 @@
+.env
+kaggle/kaggle.json
+kaggle/access_token
+__pycache__/
+*.pyc

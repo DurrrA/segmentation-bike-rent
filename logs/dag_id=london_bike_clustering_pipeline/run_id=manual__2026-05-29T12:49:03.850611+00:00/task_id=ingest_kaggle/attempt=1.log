@@ -1,0 +1,115 @@
+[2026-05-29T12:49:04.318+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-29T12:49:04.337+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: london_bike_clustering_pipeline.ingest_kaggle manual__2026-05-29T12:49:03.850611+00:00 [queued]>
+[2026-05-29T12:49:04.345+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: london_bike_clustering_pipeline.ingest_kaggle manual__2026-05-29T12:49:03.850611+00:00 [queued]>
+[2026-05-29T12:49:04.347+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2026-05-29T12:49:04.361+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): ingest_kaggle> on 2026-05-29 12:49:03.850611+00:00
+[2026-05-29T12:49:04.368+0000] {standard_task_runner.py:72} INFO - Started process 196 to run task
+[2026-05-29T12:49:04.369+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'london_bike_clustering_pipeline', 'ingest_kaggle', 'manual__2026-05-29T12:49:03.850611+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/bike_pipeline_dag.py', '--cfg-path', '/tmp/tmpftf4r0yx']
+[2026-05-29T12:49:04.373+0000] {standard_task_runner.py:105} INFO - Job 2: Subtask ingest_kaggle
+[2026-05-29T12:49:04.451+0000] {task_command.py:467} INFO - Running <TaskInstance: london_bike_clustering_pipeline.ingest_kaggle manual__2026-05-29T12:49:03.850611+00:00 [running]> on host 82c92dbb376e
+[2026-05-29T12:49:04.548+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='london_bike_clustering_pipeline' AIRFLOW_CTX_TASK_ID='ingest_kaggle' AIRFLOW_CTX_EXECUTION_DATE='2026-05-29T12:49:03.850611+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-29T12:49:03.850611+00:00'
+[2026-05-29T12:49:04.550+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-05-29T12:49:04.599+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-05-29T12:49:04.602+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/jobs/ingest_kaggle.py']
+[2026-05-29T12:49:04.613+0000] {subprocess.py:99} INFO - Output:
+[2026-05-29T12:49:07.113+0000] {subprocess.py:106} INFO - Warning: Looks like you're using an outdated API Version, please consider updating (server 2.0.2 / client 1.6.17)
+[2026-05-29T12:49:07.115+0000] {subprocess.py:106} INFO - Dataset URL: https://www.kaggle.com/datasets/kalacheva/london-bike-share-usage-dataset
+[2026-05-29T12:49:07.116+0000] {subprocess.py:106} INFO - License(s): other
+[2026-05-29T12:49:07.118+0000] {subprocess.py:106} INFO - Downloading london-bike-share-usage-dataset.zip to /opt/***/data/bronze
+[2026-05-29T12:49:07.590+0000] {subprocess.py:106} INFO -   0%|          | 0.00/24.2M [00:00<?, ?B/s]  0%|          | 0.00/24.2M [00:00<?, ?B/s]
+[2026-05-29T12:49:07.592+0000] {subprocess.py:106} INFO - Traceback (most recent call last):
+[2026-05-29T12:49:07.593+0000] {subprocess.py:106} INFO -   File "/home/***/.local/bin/kaggle", line 8, in <module>
+[2026-05-29T12:49:07.595+0000] {subprocess.py:106} INFO -     sys.exit(main())
+[2026-05-29T12:49:07.596+0000] {subprocess.py:106} INFO -              ^^^^^^
+[2026-05-29T12:49:07.599+0000] {subprocess.py:106} INFO -   File "/home/***/.local/lib/python3.11/site-packages/kaggle/cli.py", line 63, in main
+[2026-05-29T12:49:07.601+0000] {subprocess.py:106} INFO -     out = args.func(**command_args)
+[2026-05-29T12:49:07.603+0000] {subprocess.py:106} INFO -           ^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-05-29T12:49:07.605+0000] {subprocess.py:106} INFO -   File "/home/***/.local/lib/python3.11/site-packages/kaggle/api/kaggle_api_extended.py", line 1586, in dataset_download_cli
+[2026-05-29T12:49:07.608+0000] {subprocess.py:106} INFO -     self.dataset_download_files(dataset,
+[2026-05-29T12:49:07.610+0000] {subprocess.py:106} INFO -   File "/home/***/.local/lib/python3.11/site-packages/kaggle/api/kaggle_api_extended.py", line 1510, in dataset_download_files
+[2026-05-29T12:49:07.612+0000] {subprocess.py:106} INFO -     self.download_file(response, outfile, quiet, not force)
+[2026-05-29T12:49:07.614+0000] {subprocess.py:106} INFO -   File "/home/***/.local/lib/python3.11/site-packages/kaggle/api/kaggle_api_extended.py", line 1973, in download_file
+[2026-05-29T12:49:07.616+0000] {subprocess.py:106} INFO -     os.utime(outfile,
+[2026-05-29T12:49:07.618+0000] {subprocess.py:106} INFO - PermissionError: [Errno 1] Operation not permitted
+[2026-05-29T12:49:07.650+0000] {subprocess.py:106} INFO - Running: kaggle datasets download -d kalacheva/london-bike-share-usage-dataset -p /opt/***/data/bronze --unzip --force
+[2026-05-29T12:49:07.653+0000] {subprocess.py:106} INFO - Using Kaggle credentials from: env:KAGGLE_API_TOKEN
+[2026-05-29T12:49:07.655+0000] {subprocess.py:106} INFO - Traceback (most recent call last):
+[2026-05-29T12:49:07.657+0000] {subprocess.py:106} INFO -   File "/opt/***/jobs/ingest_kaggle.py", line 46, in <module>
+[2026-05-29T12:49:07.659+0000] {subprocess.py:106} INFO -     run()
+[2026-05-29T12:49:07.661+0000] {subprocess.py:106} INFO -   File "/opt/***/jobs/ingest_kaggle.py", line 36, in run
+[2026-05-29T12:49:07.666+0000] {subprocess.py:106} INFO -     subprocess.run(cmd, check=True)
+[2026-05-29T12:49:07.669+0000] {subprocess.py:106} INFO -   File "/usr/local/lib/python3.11/subprocess.py", line 571, in run
+[2026-05-29T12:49:07.671+0000] {subprocess.py:106} INFO -     raise CalledProcessError(retcode, process.args,
+[2026-05-29T12:49:07.673+0000] {subprocess.py:106} INFO - subprocess.CalledProcessError: Command '['kaggle', 'datasets', 'download', '-d', 'kalacheva/london-bike-share-usage-dataset', '-p', '/opt/***/data/bronze', '--unzip', '--force']' returned non-zero exit status 1.
+[2026-05-29T12:49:07.675+0000] {subprocess.py:110} INFO - Command exited with return code 1
+[2026-05-29T12:49:07.697+0000] {taskinstance.py:3311} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 417, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-05-29T12:49:07.705+0000] {taskinstance.py:1225} INFO - Marking task as FAILED. dag_id=london_bike_clustering_pipeline, task_id=ingest_kaggle, run_id=manual__2026-05-29T12:49:03.850611+00:00, execution_date=20260529T124903, start_date=20260529T124904, end_date=20260529T124907
+[2026-05-29T12:49:07.728+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-05-29T12:49:07.731+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 2 for task ingest_kaggle (Bash command failed. The command returned a non-zero exit code 1.; 196)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3005, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 273, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3159, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3183, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 767, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 733, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 417, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-05-29T12:49:07.763+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2026-05-29T12:49:07.790+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-05-29T12:49:07.800+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

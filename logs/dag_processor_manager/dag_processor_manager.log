@@ -1,0 +1,68 @@
+[2026-05-29T12:47:22.604+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-05-29T12:47:22.606+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-05-29T12:47:22.607+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-29T12:47:22.609+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-05-29T12:47:22.655+0000] {manager.py:824} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-29T12:47:22.732+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+--------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/bike_pipeline_dag.py    175  0.02s             0           0                                                   0
+================================================================================
+[2026-05-29T12:47:54.205+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/bike_pipeline_dag.py                           1           0  0.14s           2026-05-29T12:47:53                      10
+================================================================================
+[2026-05-29T12:48:26.007+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/bike_pipeline_dag.py                           1           0  0.22s           2026-05-29T12:48:24                      10
+================================================================================
+[2026-05-29T12:48:57.488+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/bike_pipeline_dag.py                           1           0  0.14s           2026-05-29T12:48:54                      10
+================================================================================
+[2026-05-29T12:49:29.352+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/bike_pipeline_dag.py                           1           0  0.25s           2026-05-29T12:49:25                      10
+================================================================================
+[2026-05-29T12:50:01.260+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                               PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+--------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/bike_pipeline_dag.py                           1           0  0.16s           2026-05-29T12:49:56                      10
+================================================================================
+[2026-05-29T12:50:30.394+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15
+[2026-05-29T12:50:41.604+0000] {manager.py:483} INFO - Processing files using up to 2 processes at a time 
+[2026-05-29T12:50:41.606+0000] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-05-29T12:50:41.607+0000] {manager.py:485} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2026-05-29T12:50:41.609+0000] {manager.py:821} INFO - Searching for files in /opt/airflow/dags
+[2026-05-29T12:50:41.649+0000] {manager.py:824} INFO - There are 1 files in /opt/airflow/dags
+[2026-05-29T12:50:41.724+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                 PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run      Last # of DB Queries
+--------------------------------------  -----  ---------  --------  ----------  --------------  ----------  ----------------------
+/opt/airflow/dags/bike_pipeline_dag.py    175  0.02s             0           0                                                   0
+================================================================================
+[2026-05-29T12:50:48.374+0000] {manager.py:465} INFO - Exiting gracefully upon receiving signal 15

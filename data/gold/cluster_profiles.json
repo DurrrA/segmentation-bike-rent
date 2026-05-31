@@ -1,0 +1,30 @@
+[
+  {
+    "cluster": 0,
+    "trip_count": 171945,
+    "avg_duration_min": 28.18308237556585,
+    "avg_start_hour": 13.97041495827154,
+    "avg_day_of_week": 5.434953037308442,
+    "weekend_share": 1.0,
+    "trip_share": 0.2214270904831874,
+    "top_start_station": "Hyde Park Corner, Hyde Park",
+    "top_end_station": "Hyde Park Corner, Hyde Park",
+    "top_bike_model": "CLASSIC",
+    "segment_name": "Perjalanan Akhir Pekan Panjang",
+    "segment_description": "Rata-rata durasi 28.2 menit; jam mulai sekitar 14.0; 100% perjalanan terjadi pada akhir pekan; asal paling umum: Hyde Park Corner, Hyde Park; tujuan paling umum: Hyde Park Corner, Hyde Park."
+  },
+  {
+    "cluster": 1,
+    "trip_count": 604586,
+    "avg_duration_min": 25.271710146144063,
+    "avg_start_hour": 14.034319352416365,
+    "avg_day_of_week": 2.267270495843437,
+    "weekend_share": 0.0,
+    "trip_share": 0.7785729095168126,
+    "top_start_station": "Hyde Park Corner, Hyde Park",
+    "top_end_station": "Hyde Park Corner, Hyde Park",
+    "top_bike_model": "CLASSIC",
+    "segment_name": "Perjalanan Siang Panjang",
+    "segment_description": "Rata-rata durasi 25.3 menit; jam mulai sekitar 14.0; 0% perjalanan terjadi pada akhir pekan; asal paling umum: Hyde Park Corner, Hyde Park; tujuan paling umum: Hyde Park Corner, Hyde Park."
+  }
+]
